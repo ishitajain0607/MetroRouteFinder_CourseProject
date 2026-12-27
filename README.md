@@ -30,16 +30,11 @@ It it not from user's start time.
 Input file format:
 The first six lines must be in this order:
 ___________________________________________
-Speed(in km/hr)- 32
-
-Start Time-06:00
-
-End Time-23:00
-
-Peak Hours-08:00, 10:00|17:00, 19:00
-
-Off Peak Frequency-8
-
+Speed(in km/hr)- 32 <br>
+Start Time-06:00 <br>
+End Time-23:00 <br>
+Peak Hours-08:00, 10:00|17:00, 19:00<br>
+Off Peak Frequency-8 <br>
 Peak Frequency-4
 __________________________________________
 
@@ -47,7 +42,7 @@ The "Frequency" values are intervals in minutes, and | separates peak periods.
 
 Then comes a blank line, followed by one block per metro line, with blocks separated by blank lines. Each block has the line name, then each station with its travel time in minutes from the previous one:
 
-Blue Extension
+Blue Extension <br>
 Yamuna Bank, 0 <br>
 Laxmi Nagar, 3 <br>
 Nirman Vihar, 3 <br>
