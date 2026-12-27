@@ -53,12 +53,12 @@ Kaushambi, 2 <br>
 Vaishali, 3 <br>
 __________________________________________
 
-**Source of data in the code**: <br>
+**SOURCE OF THE DATA IN THE CODE**: <br>
 1) Data has been taken from DMRC website: https://delhimetrorail.com/ <br>
 2) Since, data gets updated in real-time these are just values taken on 22/11/2025 (morning), it may not be possible to check time data <br>
 Rest the data for lines has been taken from DMRC's site itself. All the naming conventions are absolutely the same. <br>
 
-**Instructions To Run The Code**:
+**INSTRUCTIONS TO RUN THE CODE**:
 Main Menu
 1) Click on run <br>
 2) Enter mode: 1,2 or 3 <br>
@@ -74,7 +74,7 @@ Using the journey planner
 If journey is not possible and time extends beyond end time train stops
 In case current time is not between start and end times it will print no service available for both programs
 
-**Error handling**:
+**ERROR HANDLING**:
 if any mode other than 1, 2 or 3 is entered <br>
 Using the next metro finder <br>
 a) Enter line <br>
@@ -85,7 +85,7 @@ d) Enter next station <br>
 Both the stations must be on give line or it will ask you to reenter (Error is handled) <br>
 Similarly current time must be of 24 hr clock format HH:MM (If not u are prompted to re-enter) <br>
 
-**Working of the code**:
+**WORKING OF THE CODE**:
 
 ```mermaid
 flowchart TD
