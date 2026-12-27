@@ -1,5 +1,5 @@
 Aim:
-To find upcoming metro times, and plans journeys with the fewest line changes, choosing the shortest riding time among those routes.
+To find upcoming metro times, and plan journeys with the fewest line changes, choosing the shortest riding time among those routes.
 
 Definitions
 - Start time/end time: when the first and last metros leave a line's origin. Metros run in both directions. So both ends can be considered origins
@@ -9,10 +9,10 @@ Definitions
 Assumption Made
 1) Walk time between platforms is strictly greater than 0 min but less than 1 min.
 
-2) Blue Line-4 or Blue Extension as in the txt file is taken to be another line.
-If the person has to change trains at yamuna bank if he wants to go to vaishali coming from a point before yamuna bank(towards dwarka side).
+2) Blue Line-4 or Blue Extension is taken to be another metro line.
 
 3) A similar thing has been implemented for green line as green main and green extension
+
 4) Change in Frequency: (Please look at this this is VIP)
 
 I have also taken destination station into consideration. Since direction in whcih train is headed also matters. So I need two points stated and end to define the direction.
