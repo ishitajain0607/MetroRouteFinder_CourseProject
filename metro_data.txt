@@ -1,0 +1,163 @@
+Speed(in km/hr)- 32
+Start Time-06:00
+End Time-23:00
+Peak Hours-08:00, 10:00|17:00, 19:00
+Off Peak Frequency-8
+Peak Frequency-4
+
+Magenta
+Janakpuri West, 0
+Dabri Mor - Janakpuri South, 5
+Dashrath Puri, 5
+Palam, 2
+Sadar Bazar Cantonment, 4
+Terminal 1-IGI Airport, 3
+Shankar Vihar, 4
+Vasant Vihar, 2
+Munirka, 3
+R.K. Puram, 2
+IIT Delhi, 2
+Hauz Khas, 2
+Panchsheel Park, 3
+Chirag Delhi, 2
+Greater Kailash, 2
+Nehru Enclave, 2
+Kalkaji Mandir, 2
+Okhla NSIC, 2
+Sukhdev Vihar, 2
+Jamia Millia Islamia, 2
+Okhla Vihar, 3
+Jasola Vihar-Shaheen Bagh, 5
+Kalindi Kunj, 5
+Okhla Bird Sanctuary, 2
+Botanical Garden, 3
+
+Blue Extension
+Yamuna Bank, 0
+Laxmi Nagar, 3
+Nirman Vihar, 3
+Preet Vihar, 2
+Karkardooma, 2
+Anand Vihar ISBT, 2
+Kaushambi, 2
+Vaishali, 3
+
+Blue Main
+Dwarka Sector 21, 0
+Dwarka Sector 8, 3
+Dwarka Sector 9, 1
+Dwarka Sector 10, 3
+Dwarka Sector 11, 2
+Dwarka Sector 12, 2
+Dwarka Sector 13, 2
+Dwarka Sector 14, 2
+Dwarka, 3
+Dwarka Mor, 2
+Nawada, 2
+Uttam Nagar West, 2
+Uttam Nagar East, 2
+JanakPuri West, 3
+JanakPuri East, 2
+Tilak Nagar, 2
+Subhash Nagar, 1
+Tagore Garden, 2
+Rajouri Garden, 2
+Ramesh Nagar, 2
+Moti Nagar, 3
+Kirti Nagar, 2
+Shadipur, 2
+Patel Nagar, 2
+Rajendra Place, 2
+Karol Bagh, 2
+Jhandewalan, 2
+Ramakrishna Ashram Marg, 2
+Rajiv Chowk, 3
+Barakhamba, 1
+Mandi House, 3
+Supreme Court, 2
+Indraprastha, 1
+Yamuna Bank, 3
+Akshardham, 3
+Mayur Vihar-I, 3
+Mayur Vihar Extension, 2
+New Ashok Nagar, 2
+Noida Sector 15, 3
+Noida Sector 16, 2
+Noida Sector 18, 2
+Botanical Garden, 2
+Golf Course, 3
+Noida City Center, 2
+Sector-34 Noida, 2
+Sector-52 Noida, 2
+Sector-61 Noida, 2
+Sector-59 Noida, 2
+Sector-62 Noida, 3
+Noida Electronic City, 2
+
+Yellow
+Samaypur Badli, 0
+Rohini Sector 18 & 19, 2
+Haiderpur Badli Mor, 3
+Jahangirpuri, 2
+Adarsh Nagar, 2
+Azadpur, 2
+Model Town, 3
+Guru Teg Bahadur Nagar, 2
+Vishwavidyalaya, 2
+Vidhan Sabha, 2
+Civil Lines, 2
+Kashmere Gate, 3
+Chandni Chowk, 2
+Chawri Bazar, 2
+New Delhi, 2
+Rajiv Chowk, 2
+Patel Chowk, 3
+Central Secretariat, 1
+Udyog Bhawan, 2
+Lok Kalyan Marg, 3
+Jor Bagh, 2
+Dilli Haat-INA, 2
+AIIMS, 2
+Green Park, 2
+Hauz Khas, 3
+Malviya Nagar, 2
+Saket, 3
+Qutab Minar, 2
+Chhattarpur, 3
+Sultanpur, 3
+Ghitorni, 2
+Arjan Garh, 3
+Guru Dronacharya, 4
+Sikandarpur, 1
+M.G. Road, 3
+IFFCO Chowk, 2
+Millennium City Centre Gurugram, 2
+
+Green Main
+Brig. Hoshiar Singh, 0
+Bahadurgarh City, 3
+Pandit Shree Ram Sharma, 2
+Tikri Border, 2
+Tikri Kalan, 3
+Ghevra, 2
+Mundka Industrial Area, 3
+Mundka, 2
+Rajdhani Park, 2
+Nangloi Railway Station, 2
+Nangloi, 2
+Maharaja Surajmal Stadium, 2
+Udyog Nagar, 1
+PeeraGarhi, 2
+Paschim Vihar(W), 2
+Paschim Vihar(E), 2
+Madipur, 1
+Shivaji Park, 2
+Punjabi Bagh West, 3
+Punjabi Bagh, 2
+Ashok Park Main, 2
+Inderlok, 3
+
+Green Extension
+Ashok Park Main, 0
+Satguru Ram Singh Marg, 3
+Kirti Nagar, 2
