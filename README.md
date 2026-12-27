@@ -1,19 +1,16 @@
-Aim:
+**Aim**: <br>
 To find upcoming metro times, and plan journeys with the fewest line changes, choosing the shortest riding time among those routes.
 
-Definitions
+**Definitions** : <br>
 - Start time/end time: when the first and last metros leave a line's origin. Metros run in both directions. So both ends can be considered origins
 - Peak hours: Time Periods when metros leave the origin more often
 - Peak/off-peak interval: Minutes between departures during and outside peak hours
 
-Assumption Made
-1) Walk time between platforms is strictly greater than 0 min but less than 1 min.
-
-2) Blue Line-4 or Blue Extension is taken to be another metro line.
-
-3) A similar thing has been implemented for green line as green main and green extension
-
-4) Change in Frequency: (Please look at this this is VIP)
+**Assumption Made** : <br>
+1) Walk time between platforms is strictly greater than 0 min but less than 1 min. <br>
+2) Blue Line-4 or Blue Extension is taken to be another metro line. <br>
+3) A similar thing has been implemented for green line as green main and green extension. <br>
+4) Change in Frequency: (Please look at this this is VIP) <br>
 
 I have also taken destination station into consideration. Since direction in whcih train is headed also matters. So I need two points stated and end to define the direction.
 
@@ -27,7 +24,7 @@ I have also taken destination station into consideration. Since direction in whc
 NOTE: Travel time is calculated from first_metro_time (the time when u catch first metro). It is as in the assignment.
 It it not from user's start time. 
 
-Input file format:
+**Input file format**:
 The first six lines must be in this order:
 ___________________________________________
 Speed(in km/hr)- 32 <br>
@@ -41,7 +38,7 @@ __________________________________________
 The "Frequency" values are intervals in minutes, and | separates peak periods.
 
 Then comes a blank line, followed by one block per metro line, with blocks separated by blank lines. Each block has the line name, then each station with its travel time in minutes from the previous one:
-
+__________________________________________
 Blue Extension <br>
 Yamuna Bank, 0 <br>
 Laxmi Nagar, 3 <br>
@@ -51,14 +48,14 @@ Karkardooma, 2 <br>
 Anand Vihar ISBT, 2 <br>
 Kaushambi, 2 <br>
 Vaishali, 3 <br>
-
-Source of data in the code
+__________________________________________
+**Source of data in the code**:
 1) Data has been taken from DMRC website.
 https://delhimetrorail.com/
 2) Since, data gets updated in real-time these are just values taken on 22/11/2025 (morning), it may not be possible to check time data
 Rest the data for lines has been taken from DMRC's site itself. All the naming conventions are absolutely the same.
 
-Instructions To Run The Code:
+**Instructions To Run The Code**:
 Main Menu
 1) Click on run
 2) Enter mode: 1,2 or 3
@@ -66,7 +63,7 @@ Main Menu
 4) If 2 is selected then it takes you to the ride journey planner
 5) If 3 is selected  then it exits the program
 
-Error handling:
+**Error handling**:
 if any mode other than 1, 2 or 3 is entered
 Using the next metro finder
 a) Enter line
@@ -85,7 +82,7 @@ Using the journey planner
 If journey is not possible and time extends beyond end time train stops
 In case current time is not between start and end times it will print no service available for both programs
 
-Working of the code
+**Working of the code**:
 
 ```mermaid
 flowchart TD
