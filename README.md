@@ -1,12 +1,14 @@
-**Aim**: <br>
+**AIM**: <br>
 To find upcoming metro times, and plan journeys with the fewest line changes, choosing the shortest riding time among those routes.
 
-**Definitions** : <br>
+
+**DEFINITIONS** : <br>
 - Start time/end time: when the first and last metros leave a line's origin. Metros run in both directions. So both ends can be considered origins
 - Peak hours: Time Periods when metros leave the origin more often
 - Peak/off-peak interval: Minutes between departures during and outside peak hours
 
-**Assumption Made** : <br>
+
+**ASSUMPTIONS MADE** : <br>
 1) Walk time between platforms is strictly greater than 0 min but less than 1 min. <br>
 2) Blue Line-4 or Blue Extension is taken to be another metro line. <br>
 3) A similar thing has been implemented for green line as green main and green extension. <br>
@@ -24,7 +26,8 @@ I have also taken destination station into consideration. Since direction in whc
 NOTE: Travel time is calculated from first_metro_time (the time when u catch first metro). It is as in the assignment.
 It it not from user's start time. 
 
-**Input file format**:
+
+**INPUT FILE FORMAT**: <br>
 The first six lines must be in this order:
 ___________________________________________
 Speed(in km/hr)- 32 <br>
@@ -49,30 +52,19 @@ Anand Vihar ISBT, 2 <br>
 Kaushambi, 2 <br>
 Vaishali, 3 <br>
 __________________________________________
-**Source of data in the code**:
-1) Data has been taken from DMRC website.
-https://delhimetrorail.com/
-2) Since, data gets updated in real-time these are just values taken on 22/11/2025 (morning), it may not be possible to check time data
-Rest the data for lines has been taken from DMRC's site itself. All the naming conventions are absolutely the same.
+
+**Source of data in the code**: <br>
+1) Data has been taken from DMRC website: https://delhimetrorail.com/ <br>
+2) Since, data gets updated in real-time these are just values taken on 22/11/2025 (morning), it may not be possible to check time data <br>
+Rest the data for lines has been taken from DMRC's site itself. All the naming conventions are absolutely the same. <br>
 
 **Instructions To Run The Code**:
 Main Menu
-1) Click on run
-2) Enter mode: 1,2 or 3
-3) If 1 is entered then it takes you to the next metro finder
-4) If 2 is selected then it takes you to the ride journey planner
-5) If 3 is selected  then it exits the program
-
-**Error handling**:
-if any mode other than 1, 2 or 3 is entered
-Using the next metro finder
-a) Enter line
-b) Enter station
-c) Enter current time
-d) Enter next station
-
-Both the stations must be on give line or it will ask you to reenter (Error is handled)
-Similarly current time must be of 24 hr clock format HH:MM (If not u are prompted to re-enter)
+1) Click on run <br>
+2) Enter mode: 1,2 or 3 <br>
+3) If 1 is entered then it takes you to the next metro finder <br>
+4) If 2 is selected then it takes you to the ride journey planner <br>
+5) If 3 is selected then it exits the program <br>
 
 Using the journey planner
 1) Enter station (Station must be in data or it will ask you to re-enter)
@@ -81,6 +73,17 @@ Using the journey planner
 
 If journey is not possible and time extends beyond end time train stops
 In case current time is not between start and end times it will print no service available for both programs
+
+**Error handling**:
+if any mode other than 1, 2 or 3 is entered <br>
+Using the next metro finder <br>
+a) Enter line <br>
+b) Enter station <br> 
+c) Enter current time <br>
+d) Enter next station <br>
+
+Both the stations must be on give line or it will ask you to reenter (Error is handled) <br>
+Similarly current time must be of 24 hr clock format HH:MM (If not u are prompted to re-enter) <br>
 
 **Working of the code**:
 
