@@ -31,10 +31,15 @@ Input file format:
 The first six lines must be in this order:
 
 Speed(in km/hr)- 32
+
 Start Time-06:00
+
 End Time-23:00
+
 Peak Hours-08:00, 10:00|17:00, 19:00
+
 Off Peak Frequency-8
+
 Peak Frequency-4
 
 The "Frequency" values are intervals in minutes, and | separates peak periods.
