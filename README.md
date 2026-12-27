@@ -15,9 +15,7 @@ If the person has to change trains at yamuna bank if he wants to go to vaishali 
 3) A similar thing has been implemented for green line as green main and green extension
 4) Change in Frequency: (Please look at this this is VIP)
 
-- I have also taken destination station into consideration. Since direction in whcih train is headed also matters.
-
-So I need two points statd and end to define the direction.
+I have also taken destination station into consideration. Since direction in whcih train is headed also matters. So I need two points stated and end to define the direction.
 
 - a) If frequency changes from freq1 to freq2 at starting station from startTime
 - b) The changes will be only visible for a station t time away , at startTime+t.
