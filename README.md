@@ -17,10 +17,10 @@ If the person has to change trains at yamuna bank if he wants to go to vaishali 
 
 I have also taken destination station into consideration. Since direction in whcih train is headed also matters. So I need two points stated and end to define the direction.
 
-- a) If frequency changes from freq1 to freq2 at starting station from startTime
-- b) The changes will be only visible for a station t time away , at startTime+t.
-- c) This is because I am assuming I am sending trains from the starting point at a certain frequency which is ultimately reaching other stations on that line.
-- d) So the change in frequency will take time to propogate. Basically it travels with the train.
+- If frequency changes from freq1 to freq2 at starting station from startTime
+- The changes will be only visible for a station t time away , at startTime+t.
+- This is because I am assuming I am sending trains from the starting point at a certain frequency which is ultimately reaching other stations on that line.
+- So the change in frequency will take time to propogate. Basically it travels with the train.
 
 5) For input of current time only 24 hour clock inputs are allowed.
 
@@ -64,6 +64,7 @@ Main Menu
 3) If 1 is entered then it takes you to the next metro finder
 4) If 2 is selected then it takes you to the ride journey planner
 5) If 3 is selected  then it exits the program
+
 Error handling:
 if any mode other than 1, 2 or 3 is entered
 Using the next metro finder
