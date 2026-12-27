@@ -2,26 +2,27 @@ Aim:
 To find upcoming metro times, and plans journeys with the fewest line changes, choosing the shortest riding time among those routes.
 
 Definitions
-Start time/end time: when the first and last metros leave a line's origin. Metros run in both directions. So both ends can be considered origins
-Peak hours: Time Periods when metros leave the origin more often
-Peak/off-peak interval: Minutes between departures during and outside peak hours
+- Start time/end time: when the first and last metros leave a line's origin. Metros run in both directions. So both ends can be considered origins
+- Peak hours: Time Periods when metros leave the origin more often
+- Peak/off-peak interval: Minutes between departures during and outside peak hours
 
 Assumption Made
 1) Walk time between platforms is strictly greater than 0 min but less than 1 min.
+
 2) Blue Line-4 or Blue Extension as in the txt file is taken to be another line.
 If the person has to change trains at yamuna bank if he wants to go to vaishali coming from a point before yamuna bank(towards dwarka side).
-3) A similar thing has been implemented for green line as green main and green extension
 
+3) A similar thing has been implemented for green line as green main and green extension
 4) Change in Frequency: (Please look at this this is VIP)
 
-I have also taken destination station into consideration.
-Since direction in whcih train is headed also matters.
+- I have also taken destination station into consideration. Since direction in whcih train is headed also matters.
+
 So I need two points statd and end to define the direction.
 
-a) If frequency changes from freq1 to freq2 at starting station from startTime
-b) The changes will be only visible for a station t time away , at startTime+t.
-c) This is because I am assuming I am sending trains from the starting point at a certain frequency which is ultimately reaching other stations on that line.
-d) So the change in frequency will take time to propogate. Basically it travels with the train.
+- a) If frequency changes from freq1 to freq2 at starting station from startTime
+- b) The changes will be only visible for a station t time away , at startTime+t.
+- c) This is because I am assuming I am sending trains from the starting point at a certain frequency which is ultimately reaching other stations on that line.
+- d) So the change in frequency will take time to propogate. Basically it travels with the train.
 
 5) For input of current time only 24 hour clock inputs are allowed.
 
